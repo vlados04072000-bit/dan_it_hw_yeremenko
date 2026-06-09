@@ -12,7 +12,7 @@ public class NumbersApplication {
         this.name = name;
 
         Random random = new Random();
-        this.gameNumber = random.nextInt(101); // від 0 до 100 включно
+        this.gameNumber = random.nextInt(101);
     }
 
     public void startGame(Scanner scanner) {
