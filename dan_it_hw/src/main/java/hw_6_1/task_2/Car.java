@@ -1,4 +1,4 @@
-package task_2;
+package hw_6_1.task_2;
 
 public class Car extends Vehicle {
 

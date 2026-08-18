@@ -1,4 +1,4 @@
-package task_1;
+package hw_6_1.task_1;
 
 public class Bird extends Animal {
 

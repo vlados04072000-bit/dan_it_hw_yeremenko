@@ -1,4 +1,4 @@
-package task_3;
+package hw_6_1.task_3;
 
 public class Music extends Media {
 
