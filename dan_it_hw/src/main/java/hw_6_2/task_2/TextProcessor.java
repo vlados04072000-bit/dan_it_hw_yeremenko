@@ -1,4 +1,4 @@
-package task_2;
+package hw_6_2.task_2;
 
 import static java.awt.SystemColor.text;
 
